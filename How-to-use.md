@@ -2,6 +2,9 @@ Welcome to the Apokto wiki!
 The is just a single page wiki as there is not much to go over, so I will show how to use Apokto. 
 This was made in respect to [commit 77](https://github.com/Wamy-Dev/Apokto/tree/f87ef93bb5feb7cfb595b4d11e05122304690861) on Jul 20, 2022. If you are reading this and there are more commits than this, this wiki may be outdated, most likely not, but please keep that in mind.
 
+
+***
+
 ### Adding the Repo
 First you will want a device that has Cydia on it so you can use the lists in the first place. Then you will want an internet connection (duh). 
 Then you will want to go to https://repo.apokto.one and add the repo to your package manager. You don't have to use the website to do this, but it makes it easy. If you are manually adding the repo, just add it as you normally would "https://repo.apokto.one". 
@@ -23,6 +26,7 @@ Along with all the current lists available. You may choose one of these, but unl
 </div>
 
 ***
+### Creating your own list
 
 You see all of these lists, and you want to make your own. Perfect! Open your web browser and navigate to https://apokto.one and choose "build your repo". 
 
