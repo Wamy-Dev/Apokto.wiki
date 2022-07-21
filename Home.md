@@ -34,7 +34,13 @@ You see all of these lists, and you want to make your own. Perfect! Open your we
   <img src="https://github.com/Wamy-Dev/Apokto/blob/main/assets/homepage.png?raw=true" height="700">
 </div>
 
-Here you can search, select and choose all of the repos you want to add to your list. Apokto stores over 500 repos for you to choose from. From there you simply need to push submit and let the magic begin. You will get your `List ID` which is a 10 character string. From there you can download (do this first just in case) or add your custom repo list to the [Apokto repo](https://repo.apokto.one). It will be available in the repo (make sure to refresh your sources to make sure the repo is updated) under your assinged `List ID` which was given to you in all the steps. If you want to come back to the repo later and use that same list, make sure you remember that `List ID`. You may also choose to download the deb file onto your device, which you can then install in Filza or in the terminal. 
+Here you can search, select and choose all of the repos you want to add to your list. Apokto stores over 500 repos for you to choose from. From there you simply need to push submit and let the magic begin. 
+
+<div align="center">
+  <img src="https://github.com/Wamy-Dev/Apokto/blob/main/assets/builder.png?raw=true" height="700">
+</div>
+
+You will get your `List ID` which is a 10 character string. From there you can download (do this first just in case) or add your custom repo list to the [Apokto repo](https://repo.apokto.one). It will be available in the repo (make sure to refresh your sources to make sure the repo is updated) under your assinged `List ID` which was given to you in all the steps. If you want to come back to the repo later and use that same list, make sure you remember that `List ID`. You may also choose to download the deb file onto your device, which you can then install in Filza or in the terminal. 
 
 Overall it is a pretty simple process but for a lot of people it will come in handy with all these new jailbreaks happening.
 
